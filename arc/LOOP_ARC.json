@@ -1,0 +1,12 @@
+{
+ "schema":"cain42.proofloop.arc.v1",
+ "system":"compositional ARC solver (object selection, symmetry repair, split/overlay, denoise, gravity, learned colour/neighbourhood, scale inference)",
+ "steps":[
+  {"stage":"DETECT","tool":"FALSEWORK","result":"grade from FALSEWORK_ARC.json"},
+  {"stage":"PROVE","tool":"KEYSTONE witness","result":"witness_arc.py: real 3/3, broken 0/3"},
+  {"stage":"SIGN","tool":"Ed25519 + SHA-256","result":"bundle manifest signed"},
+  {"stage":"EXPORT","tool":"verify_offline.py","result":"recomputes scores and re-runs the witness"}
+ ],
+ "results":{"arc_agi_1_baseline":"2/400","arc_agi_1_system":"3/400","arc_agi_2_system":"0/120"},
+ "verdict":"ARC capability moved by one task; AGI-RSI name still NOT_SUPPORTED"
+}

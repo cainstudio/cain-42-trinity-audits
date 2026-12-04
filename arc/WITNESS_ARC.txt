@@ -1,0 +1,8 @@
+real rot90: True via rot90
+real flipud: True via cmap
+real cmap: True via cmap
+broken rot90: False via fallback
+broken flipud: False via fallback
+broken cmap: False via fallback
+real_solved=True broken_solved=0/3
+PASS
